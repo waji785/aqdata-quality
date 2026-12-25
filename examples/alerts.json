@@ -1,0 +1,28 @@
+{
+  "alerts": [
+    {
+      "name": "fatal_issues",
+      "field": "fatal",
+      "op": ">=",
+      "threshold": 1,
+      "severity": "critical",
+      "message": "Fatal data quality issues detected"
+    },
+    {
+      "name": "warnings_high",
+      "field": "warnings",
+      "op": ">=",
+      "threshold": 2,
+      "severity": "warning",
+      "message": "Multiple data quality warnings"
+    },
+    {
+      "name": "freshness_stale",
+      "field": "freshness_stale",
+      "op": ">=",
+      "threshold": 1,
+      "severity": "warning",
+      "message": "One or more datasets are stale"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "add_na_flags": true,
+  "cross_median": true,
+  "allow_ffill": true,
+  "min_cross": 20,
+  "overrides": {
+    "pe_ttm": {
+      "semantic": "DENSE",
+      "fill": "cross_median_ffill_zero",
+      "add_na_flag": true
+    },
+    "net_buy": {
+      "semantic": "EVENT",
+      "fill": "zero"
+    },
+    "margin_balance": {
+      "semantic": "SNAPSHOT",
+      "fill": "ffill_zero"
+    },
+    "close": {
+      "semantic": "PRICEVOL",
+      "fill": "none"
+    }
+  }
+}

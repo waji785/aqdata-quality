@@ -1,0 +1,16 @@
+{
+  "schedules": [
+    {
+      "name": "daily_update",
+      "cron": "0 17 * * 1-5",
+      "command": "aqdq demo --out-dir demo_output",
+      "description": "Weekday market-close quality run"
+    },
+    {
+      "name": "weekly_audit",
+      "cron": "0 9 * * 6",
+      "command": "aqdq benchmark --files 4 --rows 500 --out benchmark.json",
+      "description": "Weekend engine benchmark and audit"
+    }
+  ]
+}

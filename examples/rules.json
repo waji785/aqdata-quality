@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "extreme_return": {
+      "severity": "info"
+    },
+    "null_amount": {
+      "enabled": false
+    }
+  }
+}
